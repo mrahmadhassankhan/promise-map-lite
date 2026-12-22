@@ -1,0 +1,18 @@
+{
+  "name": "pmap-lite",
+  "version": "1.0.0",
+  "description": "Map, filter and stream over async work with a concurrency limit. Keeps order. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "default": "./index.js" } },
+  "files": ["index.js", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/t.test.js" },
+  "keywords": ["promise","map","concurrency","pool","async","parallel","p-map","batch"],
+  "author": "Ahmad Hassan Khan",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mrahmadhassankhan/pmap-lite.git" },
+  "homepage": "https://github.com/mrahmadhassankhan/pmap-lite#readme",
+  "bugs": { "url": "https://github.com/mrahmadhassankhan/pmap-lite/issues" },
+  "engines": { "node": ">=18" }
+}
